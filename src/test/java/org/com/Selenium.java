@@ -12,5 +12,19 @@ public static void main(String[] args) {
 	String title = driver.getTitle();
 	System.out.println(title);
 	driver.close();
+	
+	
+}
+public void test1() {
+	System.out.println("Java");
+
+}
+public void test2() {
+	System.out.println("Java");
+
+}
+public void test3() {
+	System.out.println("Java");
 }
 }
+
